@@ -19,12 +19,12 @@
 | 15 | The User should be able to add weight | High | None |
 | 16 | The User should be able to add type of activities | High |weight lifting, CrossFit, running etc|
 | 17 | The User should be able to connect to local gyms |High | None |
-| 18 | The User should be able to join clubs or gyms |Med | None |
+| 18 | The User should be able to join clubs |Med | None |
 | 19 | The User should be able to add height |High | None |
 | 20 | The User should be able to receive notifications of application |High  | likes, reminders, comments etc |
 | 21 | The User should be able to add links to other social medias account or promotions |Low  | None |
 | 22 | The User should be able to delete posts | High  | None |
 | 23 | The User should be able to delete comments | High | None |
-| 25 | The User should be able to update information  | High  | None |
-| 26 | The User should be able to unlike posts  | High  | None |
+| 24 | The User should be able to update information  | High  | None |
+| 25 | The User should be able to unlike posts  | High  | None |
 
