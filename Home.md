@@ -1,3 +1,5 @@
 # Project Documentation for Social Media App
 
 [Functional Requirements Document](https://github.com/jmunizt1799/YouCFit/wiki/Functional-Requirements-Documents)
+
+[Non-Functional Requirements Document](https://github.com/jmunizt1799/YouCFit/wiki/Non-Functional-Requirements-Documents)
