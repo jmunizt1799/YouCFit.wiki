@@ -27,4 +27,7 @@
 | 23 | The User should be able to delete comments | High | None |
 | 24 | The User should be able to update information  | High  | None |
 | 25 | The User should be able to unlike posts  | High  | None |
-
+| 26 | A club member should be able to have access to notifications from clubs | High  | None |
+| 27 | A club member should be able to receive discounts from club memberships | Low | None |
+| 28 | A club member should be able to get discounts on merchandise | Low  | See ID 27 |
+| 29 | A club member should be able to get discounts on memberships| Low  | See ID 27 |
