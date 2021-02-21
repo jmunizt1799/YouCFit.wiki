@@ -5,3 +5,5 @@
 [Non-Functional Requirements Document](https://github.com/jmunizt1799/YouCFit/wiki/Non-Functional-Requirements-Document#non-functional-requirements)
 
 [Original Use-Case Diagram](https://github.com/jmunizt1799/YouCFit/wiki/Original-Use-Case-Diagram)
+
+[Improved Use-Case Diagram](https://github.com/jmunizt1799/YouCFit/wiki/Improved-Use-Case-Diagram)
