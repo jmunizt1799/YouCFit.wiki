@@ -8,4 +8,6 @@
 
 [Improved Use-Case Diagram](https://github.com/jmunizt1799/YouCFit/wiki/Improved-Use-Case-Diagram)
 
-[Login Sequence Diagram](https://github.com/jmunizt1799/YouCFit/wiki/Registration-Sequence-Diagram)
+[Registration Sequence Diagram](https://github.com/jmunizt1799/YouCFit/wiki/Registration-Sequence-Diagram)
+
+[Login Sequence Diagram](https://github.com/jmunizt1799/YouCFit/wiki/Login-Sequence-Diagram)
