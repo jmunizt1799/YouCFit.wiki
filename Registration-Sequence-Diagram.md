@@ -1,1 +1,1 @@
-![](Create-Account-Communication-Diagram.png) k
+![](Create-Account-Communication-Diagram.png)
