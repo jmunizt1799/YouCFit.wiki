@@ -32,3 +32,4 @@
 | 28 | A club member should be able to get discounts on merchandise | Low  | See ID 27 |
 | 29 | A club member should be able to get discounts on memberships| Low  | See ID 27 |
 | 30 | A User should be able to get notifications of received messages| Low | None |
+| 31 | A user should be able to Login to account| High | none |
