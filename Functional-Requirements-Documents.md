@@ -31,5 +31,4 @@
 | 27 | A club member should be able to receive discounts from club memberships | Low | None |
 | 28 | A club member should be able to get discounts on merchandise | Low  | See ID 27 |
 | 29 | A club member should be able to get discounts on memberships| Low  | See ID 27 |
-| 30 | A User should be able to get notifications of someone liking their post| Low | None |
-| 31 | A user should be able to get notifications of someone commenting on their posts| Low | None|
+| 30 | A User should be able to get notifications of received messages| Low | None |
