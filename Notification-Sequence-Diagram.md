@@ -1,3 +1,4 @@
 Functional Requirement #20- Receive Notifications
+
 Functional Requirement #12- Receive Messages
 ![](https://github.com/jmunizt1799/YouCFit/blob/gh-pages/Notification-Communication-Diagram1.png)
