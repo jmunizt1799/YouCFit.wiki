@@ -18,7 +18,7 @@
 | 14 | The User should be able to add BMI to account | High |None |
 | 15 | The User should be able to add weight | High | None |
 | 16 | The User should be able to add type of activities | High |weight lifting, CrossFit, running etc|
-| 17 | The User should be able to connect to local gyms |High | None |
+| 17 | The User should be able to search local gyms |High | None |
 | 18 | The User should be able to join clubs |Med | None |
 | 19 | The User should be able to add height |High | None |
 | 20 | The User should be able to receive notifications of application |High  | likes, reminders, comments etc |
