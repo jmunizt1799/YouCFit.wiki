@@ -20,5 +20,7 @@ https://github.com/jmunizt1799/YouCFit/wiki/Timeline-Sequence-Diagram)
 [Notification Sequence Diagram](
 https://github.com/jmunizt1799/YouCFit/wiki/Notification-Sequence-Diagram)
 
+[Login To Club Sequence Diagram](https://github.com/jmunizt1799/YouCFit/wiki/Login-To-Club-Sequence-Diagram)
+
 [Club Membership Sequence Diagram](https://github.com/jmunizt1799/YouCFit/wiki/Club-Membership-Sequence-Diagram
 )
